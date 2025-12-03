@@ -1,8 +1,15 @@
 Welcome to the Autonomous wiki!
+
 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
 
 
+
+
 SampleAutoPathing.java
+
+
+
+
 package org.firstinspires.ftc.teamcode.pedroPathing.autonomous;
 
 import com.pedropathing.follower.Follower;
